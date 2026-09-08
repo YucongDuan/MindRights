@@ -1,11 +1,13 @@
 # MindRights - 认知正当程序与真价值罗盘
 
-**When AI access is restricted, demand a reason, a limit, an appeal, and a lawful alternative.**  
-**当AI访问被限制：要求依据、范围、期限、申诉和合法替代。**
+Created by Yucong Duan (段玉聪).
+
+When AI access is restricted, demand a reason, a limit, an appeal, and a lawful alternative.  
+当AI访问被限制：要求依据、范围、期限、申诉和合法替代。
 
 MindRights is a privacy-first, offline-capable open-source module for individuals facing AI capability tiers, account restrictions, content controls, anthropomorphic persuasion, or automated decisions.
 
-It does **not** bypass geofencing, identity verification, account controls, sanctions, mandatory labels, or safety systems. It creates:
+It does not bypass geofencing, identity verification, account controls, sanctions, mandatory labels, or safety systems. It creates:
 
 - a machine-readable Restriction Receipt;
 - a cognitive due-process audit;
